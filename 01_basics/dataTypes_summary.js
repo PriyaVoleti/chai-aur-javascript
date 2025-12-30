@@ -29,3 +29,26 @@ const myFunction = function(){
     console.log("Hello World");
 }
 
+// ***********************************************************************************
+
+// Stack (Primitiive) , Heap (Non Primitive)
+
+let myYoutubename =  "blabla"
+
+let anotherName = myYoutubename;
+anotherName = "blablabla"
+
+console.log(myYoutubename);
+console.log(anotherName);
+
+let userOne = {
+    email: "user@gmail.com",
+    username: "user"
+}
+
+let userTwo = userOne;
+
+userTwo.email = "user2.email.com";
+
+console.log(userOne.email);
+console.log(userTwo.email);
